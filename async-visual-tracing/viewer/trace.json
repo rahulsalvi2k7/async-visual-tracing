@@ -1,0 +1,47 @@
+[
+  {
+    "id": "87a010fba3e0488996b2e4b1e17abdf4",
+    "name": "Validate",
+    "parentId": null,
+    "start": "2026-01-11T09:23:14.8843423+00:00",
+    "end": "2026-01-11T09:23:14.9413221+00:00",
+    "status": 1,
+    "durationMs": 56.9798
+  },
+  {
+    "id": "ef46658acfa14ccb85393fb69fde60ad",
+    "name": "Parallel Calls",
+    "parentId": "87a010fba3e0488996b2e4b1e17abdf4",
+    "start": "2026-01-11T09:23:14.9432837+00:00",
+    "end": "2026-01-11T09:23:21.1476601+00:00",
+    "status": 1,
+    "durationMs": 6204.3764
+  },
+  {
+    "id": "8b32993c37e64995ab2733fb66e4ac00",
+    "name": "Service A",
+    "parentId": "ef46658acfa14ccb85393fb69fde60ad",
+    "start": "2026-01-11T09:23:16.3865902+00:00",
+    "end": "2026-01-11T09:23:17.7564595+00:00",
+    "status": 1,
+    "durationMs": 1369.8693
+  },
+  {
+    "id": "bdef4b1d7767497cbe990ecc9e004bfd",
+    "name": "Service B",
+    "parentId": "ef46658acfa14ccb85393fb69fde60ad",
+    "start": "2026-01-11T09:23:18.1306804+00:00",
+    "end": "2026-01-11T09:23:19.5679399+00:00",
+    "status": 1,
+    "durationMs": 1437.2595
+  },
+  {
+    "id": "c70cea10a25c4301837ca8fcfc3e67c4",
+    "name": "Finalize",
+    "parentId": "ef46658acfa14ccb85393fb69fde60ad",
+    "start": "2026-01-11T09:23:21.6022464+00:00",
+    "end": "2026-01-11T09:23:22.8786786+00:00",
+    "status": 1,
+    "durationMs": 1276.4322
+  }
+]

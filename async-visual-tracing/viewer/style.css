@@ -1,0 +1,29 @@
+body {
+    font-family: consolas;
+    font-size: smaller;
+}
+
+.controls {
+    margin-bottom: 10px;
+}
+
+svg {
+    border: 1px solid #ccc;
+}
+
+.node {
+    fill: #ffffff;
+    stroke: #333;
+}
+
+.failed {
+    fill: #ffe6e6;
+}
+
+.running {
+    fill: #fff3cd;
+}
+
+.hidden {
+    display: none;
+}
